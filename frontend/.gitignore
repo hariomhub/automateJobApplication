@@ -1,0 +1,54 @@
+# ROOT LEVEL
+
+# Node modules (root)
+node_modules/
+
+# Next.js build (root)
+.next/
+
+# Env files (root)
+.env
+.env.local
+.env.development
+.env.production
+
+# Clerk config (root)
+.clerk/
+
+# front_end/ LEVEL
+
+# Node modules inside front_end
+front_end/node_modules/
+
+# Next.js build inside front_end
+front_end/.next/
+
+# Env files inside front_end
+front_end/.env
+front_end/.env.local
+front_end/.env.development
+front_end/.env.production
+
+# Clerk folder inside front_end
+front_end/.clerk/
+
+# Logs
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / OS files
+
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Build outputs
+
+dist/
+out/
+
+# Typescript cache
+*.tsbuildinfo
